@@ -1,0 +1,15 @@
+/node_modules/
+/src/
+/public/
+/tmp/
+/.gemini/
+/brain/
+/package.json
+/package-lock.json
+/vite.config.js
+/.gitignore
+/.zcliignore
+/*.zip
+/*.log
+/README.md
+/index.html

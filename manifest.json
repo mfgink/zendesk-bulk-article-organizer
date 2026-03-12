@@ -1,0 +1,20 @@
+{
+    "name": "ZCLI Bulk Article Organizer",
+    "icon": "assets/logo-small.png",
+    "author": {
+        "name": "MfgInk",
+        "email": "support@mfgink.com"
+    },
+    "defaultLocale": "en",
+    "private": true,
+    "location": {
+        "support": {
+            "nav_bar": {
+                "url": "assets/index.html",
+                "icon_nav_bar": "assets/icon_nav_bar.svg"
+            }
+        }
+    },
+    "version": "1.0.0",
+    "frameworkVersion": "2.0"
+}

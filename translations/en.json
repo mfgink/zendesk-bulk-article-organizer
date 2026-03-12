@@ -1,0 +1,8 @@
+{
+    "app": {
+        "name": "ZCLI Bulk Article Organizer",
+        "short_description": "Bulk edit articles in Zendesk sidebar",
+        "long_description": "A tool to help you bulk edit, publish, and delete articles directly from your ticket sidebar.",
+        "installation_instructions": "Install the app and it will appear in your ticket sidebar."
+    }
+}

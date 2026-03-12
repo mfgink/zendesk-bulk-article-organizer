@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+/dist_app/
+/assets/main.js
+/assets/index.html
+
+# Environment / Local
+.env
+.DS_Store
+
+# Temporary / ZCLI
+/tmp/
+*.zip
+*.log
+
+# Project specific
+/.gemini/
+/brain/
